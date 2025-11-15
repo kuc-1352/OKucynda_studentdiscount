@@ -1,0 +1,14 @@
+# Ask the user for their age
+age = int(input("Enter your age: "))
+
+# Ask whether they have a student ID
+has_student_id = input("Do you have a student ID? (yes/no): ").lower() == "yes"
+
+# Use boolean logic and operators to check discount eligibility
+qualifies_for_discount = (age < 18) or has_student_id
+
+# Output the result using boolean values
+if qualifies_for_discount:
+    print("You qualify for the student discount!")
+else:
+    print("Sorry, you do not qualify for the student discount.")
